@@ -1,0 +1,844 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\jwt_usage_example.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\jwt_usage_example.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\attributes\\jwtauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\attributes\\jwtauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\closurereasonmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\closurereasonmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\models\\coursemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\models\\coursemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\models\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\models\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\models\\imagemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\models\\imagemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\imagemastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\imagemastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\models\\receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\models\\receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\receiptcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\receiptcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\impl\\ireceiptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\impl\\ireceiptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\receiptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\receiptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\models\\studentmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\models\\studentmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\enquiryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\enquiryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\staffmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\staffmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\impl\\istaffmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\impl\\istaffmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\models\\staffmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\models\\staffmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\emailtestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\emailtestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\contactuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\contactuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\placementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\placementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\paymenttypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\paymenttypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\followupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\followupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\enquirycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\enquirycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\coursemastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\coursemastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\batchmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\batchmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\controllers\\albummastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\controllers\\albummastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\impl\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\impl\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\studentmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\studentmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\impl\\istudentmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\impl\\istudentmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\placementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\placementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\coursemasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\coursemasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\impl\\iplacementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\impl\\iplacementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\models\\paymenttypemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\models\\paymenttypemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\paymenttypemasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\paymenttypemasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\impl\\ipaymenttypemasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\impl\\ipaymenttypemasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\imagemasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\imagemasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\models\\followup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\models\\followup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\followupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\followupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\impl\\ifollowupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\impl\\ifollowupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\models\\enquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\models\\enquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\impl\\icontactusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\impl\\icontactusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\models\\contactus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\models\\contactus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\closurereasonmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\closurereasonmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|d:\\computerseekho-main\\computerseekho-main\\dotnet_pvt\\dotnetrest\\service\\contactusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2C6365A-980E-4383-B15E-F37DF7B561C6}|DotNetRest\\DotNetRest.csproj|solutionrelative:dotnetrest\\service\\contactusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JWT_Usage_Example.md",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\JWT_Usage_Example.md",
+              "RelativeDocumentMoniker": "DotNetRest\\JWT_Usage_Example.md",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\JWT_Usage_Example.md",
+              "RelativeToolTip": "DotNetRest\\JWT_Usage_Example.md",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-08-28T05:04:28.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JwtAuthorizeAttribute.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Attributes\\JwtAuthorizeAttribute.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Attributes\\JwtAuthorizeAttribute.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Attributes\\JwtAuthorizeAttribute.cs",
+              "RelativeToolTip": "DotNetRest\\Attributes\\JwtAuthorizeAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T05:03:24.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Models\\JwtSettings.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\JwtSettings.cs",
+              "RelativeToolTip": "DotNetRest\\Models\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T04:58:12.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\appsettings.json",
+              "RelativeDocumentMoniker": "DotNetRest\\appsettings.json",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\appsettings.json",
+              "RelativeToolTip": "DotNetRest\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T08:08:35.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StaffMasterService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\StaffMasterService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\StaffMasterService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\StaffMasterService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\StaffMasterService.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAIAwwHcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T03:02:17.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CourseMaster.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\CourseMaster.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Models\\CourseMaster.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\CourseMaster.cs",
+              "RelativeToolTip": "DotNetRest\\Models\\CourseMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:38:02.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "DotNetRest\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwCsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:56:11.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClosureReasonMasterController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\ClosureReasonMasterController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\ClosureReasonMasterController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\ClosureReasonMasterController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\ClosureReasonMasterController.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:47:44.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Receipt.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\Receipt.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Models\\Receipt.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\Receipt.cs",
+              "RelativeToolTip": "DotNetRest\\Models\\Receipt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T02:51:38.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IReceiptService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IReceiptService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\Impl\\IReceiptService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IReceiptService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\Impl\\IReceiptService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T02:46:14.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReceiptService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\ReceiptService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\ReceiptService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\ReceiptService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\ReceiptService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAApwKcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T02:46:37.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ImageMasterController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\ImageMasterController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\ImageMasterController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\ImageMasterController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\ImageMasterController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:45:03.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ImageMaster.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\ImageMaster.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Models\\ImageMaster.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\ImageMaster.cs",
+              "RelativeToolTip": "DotNetRest\\Models\\ImageMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:49:12.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Program.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Program.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Program.cs",
+              "RelativeToolTip": "DotNetRest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:36:30.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmailTestController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\EmailTestController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\EmailTestController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\EmailTestController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\EmailTestController.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAkwO4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T07:49:59.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EnquiryService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\EnquiryService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\EnquiryService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\EnquiryService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\EnquiryService.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAADgv6IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:54:45.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PaymentTypeController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\PaymentTypeController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\PaymentTypeController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\PaymentTypeController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\PaymentTypeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T20:16:23.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PlacementController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\PlacementController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\PlacementController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\PlacementController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\PlacementController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T21:29:32.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReceiptController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\ReceiptController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\ReceiptController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\ReceiptController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\ReceiptController.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAmwCsAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T02:54:57.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAFgCAAAAAAAAAAAAAG4CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T04:11:50.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IStaffMasterService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IStaffMasterService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\Impl\\IStaffMasterService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IStaffMasterService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\Impl\\IStaffMasterService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T03:02:01.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StaffMaster.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\StaffMaster.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Models\\StaffMaster.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\StaffMaster.cs",
+              "RelativeToolTip": "DotNetRest\\Models\\StaffMaster.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwCYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T02:45:53.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StudentMaster.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\StudentMaster.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Models\\StudentMaster.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\StudentMaster.cs",
+              "RelativeToolTip": "DotNetRest\\Models\\StudentMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T15:55:21.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\StaffController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\StaffController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAEwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T03:02:38.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ContactUsController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\ContactUsController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\ContactUsController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\ContactUsController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\ContactUsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:29:25.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FollowUpController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\FollowUpController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\FollowUpController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\FollowUpController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\FollowUpController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:01:18.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EnquiryController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\EnquiryController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\EnquiryController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\EnquiryController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\EnquiryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:55:05.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CourseMasterController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\CourseMasterController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\CourseMasterController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\CourseMasterController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\CourseMasterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:39:41.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BatchMasterController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\BatchMasterController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\BatchMasterController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\BatchMasterController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\BatchMasterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:44:37.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:44:24.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IStudentMasterService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IStudentMasterService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\Impl\\IStudentMasterService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IStudentMasterService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\Impl\\IStudentMasterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T04:11:07.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "StudentMasterService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\StudentMasterService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\StudentMasterService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\StudentMasterService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\StudentMasterService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T04:11:28.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AlbumMasterController.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\AlbumMasterController.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Controllers\\AlbumMasterController.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Controllers\\AlbumMasterController.cs",
+              "RelativeToolTip": "DotNetRest\\Controllers\\AlbumMasterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T05:38:06.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\JwtService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\Impl\\JwtService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\JwtService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\Impl\\JwtService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwA0AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:11:45.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DotNetRest\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DotNetRest\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T06:55:42.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PlacementService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\PlacementService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\PlacementService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\PlacementService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\PlacementService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T21:29:13.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IPlacementService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IPlacementService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\Impl\\IPlacementService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IPlacementService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\Impl\\IPlacementService.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAA8wEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T21:28:53.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CourseMasterService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\CourseMasterService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\CourseMasterService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\CourseMasterService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\CourseMasterService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:39:17.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PaymentTypeMaster.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\PaymentTypeMaster.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Models\\PaymentTypeMaster.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\PaymentTypeMaster.cs",
+              "RelativeToolTip": "DotNetRest\\Models\\PaymentTypeMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T20:28:12.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PaymentTypeMasterService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\PaymentTypeMasterService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\PaymentTypeMasterService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\PaymentTypeMasterService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\PaymentTypeMasterService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T20:16:01.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IPaymentTypeMasterService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IPaymentTypeMasterService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\Impl\\IPaymentTypeMasterService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IPaymentTypeMasterService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\Impl\\IPaymentTypeMasterService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAiwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T20:12:11.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ImageMasterService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\ImageMasterService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\ImageMasterService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\ImageMasterService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\ImageMasterService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowCoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:44:39.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Enquiry.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\Enquiry.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Models\\Enquiry.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\Enquiry.cs",
+              "RelativeToolTip": "DotNetRest\\Models\\Enquiry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T05:19:04.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FollowUp.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\FollowUp.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Models\\FollowUp.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\FollowUp.cs",
+              "RelativeToolTip": "DotNetRest\\Models\\FollowUp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:19:38.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IFollowUpService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IFollowUpService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\Impl\\IFollowUpService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IFollowUpService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\Impl\\IFollowUpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:00:37.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FollowUpService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\FollowUpService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\FollowUpService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\FollowUpService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\FollowUpService.cs",
+              "ViewState": "AgIAAB8BAAAAAAAAAAAmwDIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:00:58.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IContactUsService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IContactUsService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\Impl\\IContactUsService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\Impl\\IContactUsService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\Impl\\IContactUsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:18:37.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ClosureReasonMasterService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\ClosureReasonMasterService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\ClosureReasonMasterService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\ClosureReasonMasterService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\ClosureReasonMasterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:21:06.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ContactUsService.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\ContactUsService.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Service\\ContactUsService.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Service\\ContactUsService.cs",
+              "RelativeToolTip": "DotNetRest\\Service\\ContactUsService.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:18:40.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ContactUs.cs",
+              "DocumentMoniker": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\ContactUs.cs",
+              "RelativeDocumentMoniker": "DotNetRest\\Models\\ContactUs.cs",
+              "ToolTip": "D:\\COMPUTERSEEKHO-main\\COMPUTERSEEKHO-main\\DotNet_Pvt\\DotNetRest\\Models\\ContactUs.cs",
+              "RelativeToolTip": "DotNetRest\\Models\\ContactUs.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAiwB4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:18:30.677Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
